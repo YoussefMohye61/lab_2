@@ -1,0 +1,23 @@
+header {
+    background-color: bisque;
+    padding: 40px 0;
+    text-align: center;
+}
+
+#About p {
+    color: darkorange;
+}
+
+#About {
+    line-height: 3.0;
+
+}
+
+.contact_button {
+    padding: 12px 24px;
+    background-color: gold;
+    border: 50;
+    text-shadow: 2px 2px red;
+
+
+}
